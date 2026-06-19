@@ -1,0 +1,1 @@
+Empêche les utilisateurs Community non administrateurs d'envoyer des photos directement dans leur album racine Community.

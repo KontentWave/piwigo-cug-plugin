@@ -1,0 +1,17 @@
+{
+  "name": "marcel/community-upload-guard",
+  "description": "Community Upload Guard for Piwigo",
+  "type": "piwigo-plugin",
+  "scripts": {
+    "test": "vendor/bin/phpunit"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^11.5"
+  },
+  "authors": [
+    {
+      "name": "Marcel"
+    }
+  ],
+  "require": {}
+}

@@ -1,0 +1,1 @@
+Prevent non-admin Community users from uploading photos directly into their Community root album.
